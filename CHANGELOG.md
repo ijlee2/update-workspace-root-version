@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.11
+
+### Patch Changes
+
+- [`cd9eaf0`](https://github.com/ijlee2/update-workspace-root-version/commit/cd9eaf0a5f1d966cdbeb581f3c141995fdc8bdb9) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.0.10
 
 ### Patch Changes
