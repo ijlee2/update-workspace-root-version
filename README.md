@@ -15,9 +15,9 @@
 
 Git tags mark a specific point in a repo's history and are usually created at the time of release. Thanks to these tags, we can easily send people links and point to specific code. We can also compare tags to see how files have changed.
 
-Creating tags can be tricky in monorepos, because we can release many packages at once. How do we create just 1 tag (no matter how many packages) and give it a name that resembles a [semantic version](https://semver.org/)?
+Creating tags can be tricky in monorepos, because we can release many packages at once. How do we create just 1 tag (no matter how many packages) and give it a name that resembles a [semantic version](https://semver.org)?
 
-Solution: We let the version of the workspace root indicate the state of the whole project, then set the tag name to be this version. `update-workspace-root-version` helps you update the version automatically.
+Solution: We assign the workspace root a version to describe the state of the whole project. `update-workspace-root-version` assigns this version for us. Finally, we create a tag with the workspace root version as its name. 
 
 
 ## Usage
@@ -46,7 +46,7 @@ Then, run the codemod before you create a tag. For example, after [changesets](h
 
 <summary>Optional: Specify the algorithm</summary>
 
-Learn more about the algorithms at https://crunchingnumbers.live/2024/09/15/moving-mountains/.
+By default, the codemod uses the algorithm called highest version. [Learn more about the algorithms](https://crunchingnumbers.live/2024/09/15/moving-mountains).
 
 ```sh
 # Highest version (default)
