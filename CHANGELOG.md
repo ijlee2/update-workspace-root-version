@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.13
+
+### Patch Changes
+
+- [#55](https://github.com/ijlee2/update-workspace-root-version/pull/55) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.0.12
 
 ### Patch Changes

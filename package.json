@@ -1,6 +1,6 @@
 {
   "name": "update-workspace-root-version",
-  "version": "3.0.12",
+  "version": "3.0.13",
   "description": "Update the workspace root version in a monorepo",
   "keywords": [
     "codemod",
